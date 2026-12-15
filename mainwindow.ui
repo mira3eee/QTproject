@@ -18,9 +18,9 @@
     <property name="geometry">
      <rect>
       <x>30</x>
-      <y>10</y>
+      <y>70</y>
       <width>731</width>
-      <height>351</height>
+      <height>291</height>
      </rect>
     </property>
     <property name="sizePolicy">
@@ -65,6 +65,37 @@
     </property>
     <property name="text">
      <string>Крутить</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="wstorebutton">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>530</y>
+      <width>141</width>
+      <height>24</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Магазин</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="balancelabel">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>10</y>
+      <width>221</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>15</pointsize>
+     </font>
+    </property>
+    <property name="text">
+     <string>Кристаллы: 0</string>
     </property>
    </widget>
   </widget>

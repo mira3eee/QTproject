@@ -20,6 +20,8 @@ public:
 private slots:
     void onPushButtonClicked();
 
+    void onWstorebuttonClicked();
+
 private:
     Ui::MainWindow *ui;
 };
