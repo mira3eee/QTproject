@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/img">
+        <file>img/babka3.jpg</file>
+        <file>img/babka5.jpg</file>
+        <file>img/cat5.jpg</file>
+        <file>img/Dottore4.jpg</file>
+        <file>img/flattershy5.jpg</file>
+        <file>img/kimchi5.jpg</file>
+        <file>img/otmorozok3.jpg</file>
+    </qresource>
+</RCC>
