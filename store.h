@@ -26,6 +26,7 @@ private slots:
 
 private:
     Ui::store *ui;
+    int buyClick = 0;
 };
 
 #endif // STORE_H

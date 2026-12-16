@@ -3,7 +3,6 @@
 #include "store.h"
 #include "global.h"
 #include <QRandomGenerator>
-#include <QMessageBox>
 #include <QPixmap>
 
 MainWindow::MainWindow(QWidget *parent)
@@ -46,7 +45,6 @@ void MainWindow::onPushButtonClicked()
             ui->labelimage->setPixmap(QPixmap(":/img/img/otmorozok3.jpg"));
         }
 }
-
 
 void MainWindow::onWstorebuttonClicked()
 {

@@ -2,6 +2,7 @@
 #include "ui_store.h"
 #include "authwindow.h"
 #include "global.h"
+#include "warning.h"
 
 store::store(QWidget *parent)
     : QWidget(parent)
@@ -44,7 +45,16 @@ void store::onBuy1500buttonClicked()
 
 void store::onBuy7500buttonClicked()
 {
+    buyClick++;
+    if (buyClick >= 7){
+        warning w(this);
+        w.exec();
+        ui->balancelabel->setText("Кристаллы: " + QString::number(crystals));
+        buyClick = 0;
+        return;
+    }
     crystals += 7500;
     ui->balancelabel->setText("Кристаллы: " + QString::number(crystals));
+
 }
 

@@ -20,6 +20,8 @@ private slots:
 
     void onStorebuttonClicked();
 
+    void on_leavebutton_clicked();
+
 private:
     Ui::authwindow *ui;
 };

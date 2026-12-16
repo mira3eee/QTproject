@@ -10,18 +10,24 @@ SOURCES += \
     authwindow.cpp \
     main.cpp \
     mainwindow.cpp \
-    store.cpp
+    shtraf.cpp \
+    store.cpp \
+    warning.cpp
 
 HEADERS += \
     authwindow.h \
     global.h \
     mainwindow.h \
-    store.h
+    shtraf.h \
+    store.h \
+    warning.h
 
 FORMS += \
     authwindow.ui \
     mainwindow.ui \
-    store.ui
+    shtraf.ui \
+    store.ui \
+    warning.ui
 
 # Default rules for deployment.
 qnx: target.path = /tmp/$${TARGET}/bin

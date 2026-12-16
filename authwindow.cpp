@@ -2,6 +2,7 @@
 #include "ui_authwindow.h"
 #include "mainwindow.h"
 #include "store.h"
+#include "warning.h"
 
 authwindow::authwindow(QWidget *parent)
     : QMainWindow(parent)
@@ -30,5 +31,12 @@ void authwindow::onStorebuttonClicked()
     store *w = new store();
     w->show();
     this->close();
+}
+
+
+void authwindow::on_leavebutton_clicked()
+{
+    warning *w = new warning();
+    w->show();
 }
 
