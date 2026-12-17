@@ -17,26 +17,20 @@ authwindow::~authwindow()
 {
     delete ui;
 }
-
 void authwindow::onAuthbuttonClicked()
 {
     MainWindow *w = new MainWindow();
     w->show();
     this->close();
 }
-
-
 void authwindow::onStorebuttonClicked()
 {
     store *w = new store();
     w->show();
     this->close();
 }
-
-
 void authwindow::on_leavebutton_clicked()
 {
-    warning *w = new warning();
-    w->show();
+    this->close();
 }
 

@@ -22,6 +22,10 @@ private slots:
 
     void onWstorebuttonClicked();
 
+    void on_actionabout_QT_triggered();
+
+    void on_backbutton_clicked();
+
 private:
     Ui::MainWindow *ui;
 };

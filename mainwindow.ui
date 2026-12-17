@@ -57,8 +57,8 @@
    <widget class="QPushButton" name="pushButton">
     <property name="geometry">
      <rect>
-      <x>504</x>
-      <y>490</y>
+      <x>560</x>
+      <y>530</y>
       <width>231</width>
       <height>24</height>
      </rect>
@@ -83,7 +83,7 @@
    <widget class="QLabel" name="balancelabel">
     <property name="geometry">
      <rect>
-      <x>10</x>
+      <x>560</x>
       <y>10</y>
       <width>221</width>
       <height>20</height>
@@ -98,9 +98,70 @@
      <string>Кристаллы: 0</string>
     </property>
    </widget>
+   <widget class="QPushButton" name="backbutton">
+    <property name="geometry">
+     <rect>
+      <x>90</x>
+      <y>10</y>
+      <width>75</width>
+      <height>24</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Назад</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelkrutka">
+    <property name="geometry">
+     <rect>
+      <x>200</x>
+      <y>470</y>
+      <width>411</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>25</pointsize>
+     </font>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
   </widget>
-  <widget class="QMenuBar" name="menubar"/>
   <widget class="QStatusBar" name="statusbar"/>
+  <widget class="QMenuBar" name="menuBar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="cursor">
+    <cursorShape>ArrowCursor</cursorShape>
+   </property>
+   <widget class="QMenu" name="menucvedenia">
+    <property name="title">
+     <string>Справка</string>
+    </property>
+    <addaction name="actionoptions"/>
+    <addaction name="actionabout_QT"/>
+   </widget>
+   <addaction name="menucvedenia"/>
+  </widget>
+  <action name="actionoptions">
+   <property name="text">
+    <string>options</string>
+   </property>
+  </action>
+  <action name="actionabout_QT">
+   <property name="text">
+    <string>О QT</string>
+   </property>
+  </action>
  </widget>
  <resources/>
  <connections/>

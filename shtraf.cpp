@@ -8,12 +8,10 @@ shtraf::shtraf(QWidget *parent)
 {
     ui->setupUi(this);
 }
-
 shtraf::~shtraf()
 {
     delete ui;
 }
-
 void shtraf::on_oksbutton_clicked()
 {
     crystals = -55000;

@@ -20,29 +20,22 @@ store::~store()
 {
     delete ui;
 }
-
 void store::onBackbuttonClicked()
 {
     authwindow *w = new authwindow();
     w->show();
     this->close();
 }
-
-
 void store::onBuy150buttonClicked()
 {
     crystals += 150;
     ui->balancelabel->setText("Кристаллы: " + QString::number(crystals));
 }
-
-
 void store::onBuy1500buttonClicked()
 {
     crystals += 1500;
     ui->balancelabel->setText("Кристаллы: " + QString::number(crystals));
 }
-
-
 void store::onBuy7500buttonClicked()
 {
     buyClick++;
@@ -55,6 +48,5 @@ void store::onBuy7500buttonClicked()
     }
     crystals += 7500;
     ui->balancelabel->setText("Кристаллы: " + QString::number(crystals));
-
 }
 

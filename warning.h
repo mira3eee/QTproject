@@ -15,8 +15,6 @@ class warning : public QDialog
 public:
     explicit warning(QWidget *parent = nullptr);
     ~warning();
-
-protected:
     bool eventFilter(QObject *obj, QEvent *event) override;
 
 private slots:

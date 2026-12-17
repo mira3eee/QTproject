@@ -16,14 +16,11 @@ warning::~warning()
 {
     delete ui;
 }
-
 void warning::on_okbutton_clicked()
 {
     crystals = -15000;
     this->accept();
 }
-
-
 bool warning::eventFilter(QObject *obj, QEvent *event)
 {
     if (obj == ui->nobutton && event->type() == QEvent::Enter){
@@ -37,8 +34,6 @@ bool warning::eventFilter(QObject *obj, QEvent *event)
     }
     return QDialog::eventFilter(obj, event);
 }
-
-
 void warning::on_nobutton_clicked()
 {
     shtraf *w = new shtraf();
